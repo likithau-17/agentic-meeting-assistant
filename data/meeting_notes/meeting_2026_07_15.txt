@@ -1,0 +1,43 @@
+ACME CORP — MEETING NOTES
+
+Meeting Date:
+July 15, 2026
+
+Meeting Type:
+Project Kickoff
+
+Attendees:
+- Sarah Mitchell — VP of Operations, Acme Corp
+- Daniel Lee — Director of Technology, Acme Corp
+- Priya Raman — Project Manager, Acme Corp
+- Our Delivery Manager
+- Our Technical Lead
+
+Discussion Summary:
+The teams reviewed the objectives and scope of the Enterprise Analytics
+Platform implementation.
+
+Acme emphasized the importance of improving visibility into sales and
+operational performance. The executive team wants real-time dashboards
+available before the end of the implementation period.
+
+Daniel Lee highlighted the importance of reliable API integrations and
+requested clear technical documentation for all integrations.
+
+Sarah Mitchell emphasized that the September production target is important
+for the business because Acme wants the new reporting capabilities available
+for the upcoming quarterly planning cycle.
+
+Decisions:
+- Weekly project status meetings will be held.
+- Critical blockers will be communicated immediately.
+- Integration testing will begin after the initial platform setup.
+
+Action Items:
+1. Our team to provide the initial project implementation plan.
+2. Our technical team to prepare API integration documentation.
+3. Acme to provide access to the required test environment.
+
+Client Concerns:
+- Meeting the September production target.
+- Minimizing disruption to existing reporting processes.

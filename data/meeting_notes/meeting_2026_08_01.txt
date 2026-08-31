@@ -1,0 +1,49 @@
+ACME CORP — MEETING NOTES
+
+Meeting Date:
+August 1, 2026
+
+Meeting Type:
+Project Status Review
+
+Attendees:
+- Sarah Mitchell — VP of Operations, Acme Corp
+- Daniel Lee — Director of Technology, Acme Corp
+- Priya Raman — Project Manager, Acme Corp
+- Our Delivery Manager
+- Our Technical Lead
+
+Project Progress:
+The core analytics platform infrastructure has been provisioned.
+The sales data ingestion pipeline is operational, and development of the
+executive dashboard has started.
+
+Discussion Summary:
+The team reviewed progress against the implementation plan.
+
+Daniel Lee reported that the API integration work had started but some
+technical documentation from the client side was still pending.
+
+The teams also discussed data quality issues in historical sales records.
+These issues need to be resolved before user acceptance testing.
+
+Sarah Mitchell asked whether the September 30 production target remained
+achievable.
+
+Our team confirmed that the target was still achievable provided that
+integration testing and data validation progressed according to plan.
+
+Decisions:
+- Continue with the September 30 production target.
+- Prioritize API integration testing.
+- Review data quality issues in the next status meeting.
+
+Action Items:
+1. Our technical team to complete API integration setup.
+2. Acme technical team to provide missing API documentation.
+3. Our data team to investigate historical sales data quality issues.
+4. Project managers to track progress against the September deployment target.
+
+Client Concerns:
+- Whether integration testing will affect the deployment timeline.
+- Data quality in historical sales records.

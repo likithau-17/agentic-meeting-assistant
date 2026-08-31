@@ -1,0 +1,43 @@
+ACME CORP — COMPANY PROFILE
+
+Company:
+Acme Corp
+
+Industry:
+Enterprise Retail and E-commerce
+
+Headquarters:
+Austin, Texas, USA
+
+Company Overview:
+Acme Corp is a mid-sized enterprise retail company that operates an
+omnichannel e-commerce business. The company is currently modernizing its
+technology platform to improve customer experience, operational efficiency,
+and business analytics.
+
+Current Engagement:
+Our team is working with Acme Corp on an Enterprise Analytics Platform
+implementation. The platform is intended to provide Acme's business and
+operations teams with centralized reporting, real-time dashboards, and
+analytics capabilities.
+
+Business Goals:
+1. Improve visibility into sales and operational performance.
+2. Provide real-time dashboards for business leaders.
+3. Reduce manual reporting effort.
+4. Improve decision-making through centralized analytics.
+
+Key Stakeholders:
+- Sarah Mitchell — VP of Operations and executive sponsor.
+- Daniel Lee — Director of Technology and technical decision maker.
+- Priya Raman — Project Manager and primary day-to-day contact.
+
+Client Priorities:
+Acme's highest priorities are a predictable implementation timeline,
+reliable system performance, and minimal disruption to existing business
+operations.
+
+Known Concerns:
+The client has expressed concerns about deployment timelines and dashboard
+performance. They want clear communication about project risks and upcoming
+milestones.

@@ -1,0 +1,46 @@
+ACME CORP — CONTRACT SUMMARY
+
+Engagement:
+Enterprise Analytics Platform Implementation
+
+Contract Start:
+June 1, 2026
+
+Planned Implementation Period:
+June 1, 2026 to September 30, 2026
+
+Scope:
+- Analytics platform implementation.
+- Sales and operational data integration.
+- Executive dashboards.
+- User authentication integration.
+- Initial user acceptance testing support.
+- Production deployment support.
+
+Key Deliverables:
+1. Data ingestion pipelines.
+2. Analytics platform configuration.
+3. Executive dashboards.
+4. Integration with agreed enterprise APIs.
+5. User acceptance testing support.
+6. Production deployment.
+
+Timeline Expectations:
+The implementation is expected to reach production by September 30, 2026.
+Any significant delay should be communicated to the client as early as
+possible along with an updated recovery plan.
+
+Communication Expectations:
+- Weekly project status updates.
+- Immediate communication of critical blockers.
+- Major timeline changes should be discussed with the executive sponsor.
+
+Acceptance:
+The client will conduct user acceptance testing before production
+deployment. Production deployment is dependent on successful completion of
+integration testing and client acceptance.
+
+Important Constraint:
+The September 30 production target is a key contractual milestone.
+Integration testing and performance issues should therefore be closely
+monitored.

@@ -1,0 +1,73 @@
+ACME CORP — MEETING NOTES
+
+Meeting Date:
+August 20, 2026
+
+Meeting Type:
+Project Status Review
+
+Attendees:
+- Sarah Mitchell — VP of Operations, Acme Corp
+- Daniel Lee — Director of Technology, Acme Corp
+- Priya Raman — Project Manager, Acme Corp
+- Our Delivery Manager
+- Our Technical Lead
+
+Project Progress:
+The analytics platform infrastructure and sales data ingestion pipeline
+are complete. The executive dashboard is available for internal testing.
+
+Integration testing with Acme's production-like environment has started,
+but progress is slower than planned.
+
+Discussion Summary:
+The main focus of the meeting was integration testing and the remaining
+work required before production deployment.
+
+Daniel Lee reported that API integration testing had encountered several
+issues and would require additional time.
+
+The team also reviewed dashboard performance. The executive dashboard
+responds acceptably for normal datasets but becomes slow when large
+historical datasets are queried.
+
+Sarah Mitchell expressed concern that continued delays could affect the
+September 30 production target.
+
+Our team explained that the target is still possible but depends on
+completing integration testing and performance optimization quickly.
+
+The teams agreed that the next status meeting should include a clearer
+deployment timeline and ownership for all remaining tasks.
+
+Decisions:
+- Prioritize completion of integration testing.
+- Prioritize dashboard performance optimization.
+- Prepare a revised deployment timeline.
+- Track all remaining tasks with clear owners.
+
+Open Action Items:
+1. Our technical team to resolve outstanding API integration issues.
+2. Our performance team to optimize dashboard response time.
+3. Our project manager to prepare a revised deployment timeline.
+4. Acme technical team to confirm the production testing environment.
+5. Both teams to confirm the user acceptance testing schedule.
+
+Risks:
+- Integration testing delays may push the production deployment date.
+- Dashboard performance may not meet the expected user experience.
+- User acceptance testing could be compressed if technical work takes longer.
+
+Client Concerns:
+- September 30 production target.
+- Dashboard performance for large datasets.
+- Visibility into remaining project risks.
+- Clear ownership of outstanding tasks.
+
+Next Meeting Focus:
+The next meeting should focus on:
+1. Integration testing status.
+2. Dashboard performance improvements.
+3. Revised deployment timeline.
+4. User acceptance testing readiness.
+5. Remaining blockers and action-item ownership.
